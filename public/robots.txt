@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caret.joris.wtf/sitemap.xml
